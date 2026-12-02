@@ -1,7 +1,7 @@
-fastapi
-uvicorn[standard]
-python-multipart
+runpod
+livekit
 opencv-python-headless
 numpy
-onnxruntime
+requests
+onnxruntime-gpu
 insightface
